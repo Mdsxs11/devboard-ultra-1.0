@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>DevBoard Ultra v1.0</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Highlight.js -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github-dark.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+</head>
+<body>
+
+<header>
+    <h1>🚀 DevBoard Ultra v1.0</h1>
+    <button id="toggleTheme">🌙</button>
+</header>
+
+<section class="controls">
+    <input type="text" id="searchInput" placeholder="Buscar snippet...">
+
+    <select id="filterLanguage">
+        <option value="all">Todos</option>
+        <option value="HTML">HTML</option>
+        <option value="CSS">CSS</option>
+        <option value="JavaScript">JavaScript</option>
+        <option value="SQL">SQL</option>
+        <option value="Otros">Otros</option>
+    </select>
+</section>
+
+<section class="form-section">
+    <input type="text" id="title" placeholder="Título del snippet">
+
+    <select id="language">
+        <option value="HTML">HTML</option>
+        <option value="CSS">CSS</option>
+        <option value="JavaScript">JavaScript</option>
+        <option value="SQL">SQL</option>
+        <option value="Otros">Otros</option>
+    </select>
+
+    <textarea id="code" placeholder="Escribe tu código aquí..."></textarea>
+
+    <button id="saveBtn">Guardar</button>
+    <button id="exportBtn">Exportar JSON</button>
+    <input type="file" id="importFile" hidden>
+    <button id="importBtn">Importar JSON</button>
+</section>
+
+<section class="stats">
+    <p>Total: <span id="totalSnippets">0</span></p>
+    <p>Lenguaje más usado: <span id="mostUsed">-</span></p>
+</section>
+
+<section id="snippetsContainer"></section>
+
+<script src="app.js"></script>
+<script>hljs.highlightAll();</script>
+</body>
+</html>
